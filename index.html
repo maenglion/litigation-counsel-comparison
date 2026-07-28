@@ -1,155 +1,624 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soul Spectrum Inc. · 2e Studio</title>
-    <meta name="description" content="2e Studio supports neurodivergent children's intense interests and helps turn them into real, shipping products. Rooted in lived experience of AuDHD.">
-    <meta name="robots" content="index, follow">
+    <title>공공기관 소송위임변호사 제도 비교조사</title>
+    <meta name="description" content="공공기관 소송위임변호사 개인정보 보호 의무 부과 대상 및 제재 단위 비교 (신보·기보·KAMCO·HF·건보공단·예보·근복공·신보재단)">
+    <meta name="robots" content="noindex, nofollow">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+        body { font-family: 'Noto Sans KR', system-ui, sans-serif; }
+        .status-confirmed { background-color: #E2EFDA; color: #2d6a2d; }
+        .status-unconfirmed { background-color: #FFF2CC; color: #7a5c00; }
+        .status-unavailable { background-color: #FCE4D6; color: #8b2500; }
+        .status-partial { background-color: #DEEAF1; color: #1a4a6e; }
+        table { border-collapse: collapse; }
+        th, td { vertical-align: top; }
+        .sticky-col { position: sticky; left: 0; z-index: 10; background: white; }
+        .sticky-col-2 { position: sticky; left: 80px; z-index: 10; background: white; }
+        tr:nth-child(even) .sticky-col,
+        tr:nth-child(even) .sticky-col-2 { background: #f8fafc; }
+        .tooltip { position: relative; cursor: help; }
+        .tooltip:hover .tooltip-text { display: block; }
+        .tooltip-text { display: none; position: absolute; bottom: 125%; left: 50%; transform: translateX(-50%); background: #1e293b; color: white; font-size: 12px; padding: 6px 10px; border-radius: 6px; white-space: nowrap; z-index: 100; min-width: 200px; white-space: normal; line-height: 1.5; }
     </style>
 </head>
-<body class="bg-stone-50 text-stone-900">
+<body class="bg-slate-50 text-slate-900">
 
-    <!-- Header -->
-    <header class="bg-stone-50/90 backdrop-blur border-b border-stone-200 sticky top-0 z-50">
-        <nav class="max-w-3xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="text-xl font-semibold tracking-tight">Soul Spectrum <span class="text-stone-400 font-normal">/ 2e Studio</span></a>
-            <div class="hidden md:flex space-x-7 text-sm font-medium text-stone-600">
-                <a href="#approach" class="hover:text-stone-900">Approach</a>
-                <a href="#work" class="hover:text-stone-900">Work</a>
-                <a href="#team" class="hover:text-stone-900">Team</a>
-                <a href="#contact" class="hover:text-stone-900">Contact</a>
-            </div>
-            <div class="md:hidden">
-                <button id="menu-btn" class="text-stone-600 focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
-                </button>
-            </div>
-        </nav>
-        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-1 text-sm text-stone-600">
-            <a href="#approach" class="block py-1.5 hover:text-stone-900">Approach</a>
-            <a href="#work" class="block py-1.5 hover:text-stone-900">Work</a>
-            <a href="#team" class="block py-1.5 hover:text-stone-900">Team</a>
-            <a href="#contact" class="block py-1.5 hover:text-stone-900">Contact</a>
+<!-- Header -->
+<header class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-screen-xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div>
+            <h1 class="text-base font-semibold">공공기관 소송위임변호사 제도 비교조사</h1>
+            <p class="text-xs text-slate-400 mt-0.5">개인정보 보호 의무 부과 대상 · 제재 단위 · 재진입 제한 규정</p>
         </div>
-    </header>
-
-    <main class="max-w-3xl mx-auto px-6">
-
-        <!-- Home / Intro -->
-        <section id="home" class="pt-20 pb-16">
-            <h1 class="text-4xl md:text-5xl font-semibold tracking-tight leading-tight mb-4">Soul Spectrum Inc.</h1>
-            <p class="text-xl text-stone-500 mb-8">2e Studio</p>
-            <p class="text-lg text-stone-700 leading-relaxed mb-4">2e Studio supports neurodivergent children's intense interests and helps turn those interests into real, shipping products.</p>
-            <p class="text-lg text-stone-700 leading-relaxed">Rooted in lived experience of AuDHD, we work by building actual services and applications alongside the child rather than following conventional educational paths.</p>
-        </section>
-
-        <!-- Approach -->
-        <section id="approach" class="py-16 border-t border-stone-200">
-            <h2 class="text-2xl font-semibold tracking-tight mb-6">Approach</h2>
-            <div class="space-y-5 text-stone-700 leading-relaxed">
-                <p>Many children with AuDHD develop deep, focused interests that do not fit easily into standard classroom structures. Performance and capability often remain invisible when the environment prioritizes compliance over engagement with systems, data, and tools.</p>
-                <p>2e Studio starts from those interests. We treat them as the primary material for learning and product development. The goal is not to adapt the child to a fixed curriculum, but to create conditions where the child's way of noticing, organizing, and exploring information can become working software.</p>
-                <p>Projects are real. They have architecture, data models, interfaces, and iteration cycles. Adult involvement varies&mdash;sometimes denser scaffolding, sometimes lighter&mdash;always calibrated to the child's current capacity while steadily increasing completeness over time.</p>
-            </div>
-        </section>
-
-        <!-- Work -->
-        <section id="work" class="py-16 border-t border-stone-200">
-            <h2 class="text-2xl font-semibold tracking-tight mb-10">Work</h2>
-
-            <!-- Hudadak -->
-            <div class="mb-16">
-                <div class="flex items-center gap-3 mb-4">
-                    <h3 class="text-xl font-semibold">Hudadak</h3>
-                    <span class="text-xs font-medium text-stone-500 border border-stone-300 rounded-full px-2.5 py-0.5">Private · closed testing</span>
-                </div>
-                <div class="grid md:grid-cols-2 gap-6 items-start">
-                    <div class="rounded-xl overflow-hidden border border-stone-200 bg-white">
-                        <img src="https://res.cloudinary.com/dnswboo5z/image/upload/f_auto,q_auto,w_800/v1785007090/%ED%9B%84%EB%8B%A4%EB%8B%A5-%EA%B8%B0%EB%B3%B8%EC%97%90-%EC%B6%A9%EC%8B%A4_eng_ok2tpz.png" alt="Hudadak — Back to basics: just PM10, PM2.5, and key gases" class="w-full h-auto">
-                    </div>
-                    <div class="space-y-4 text-stone-700 leading-relaxed">
-                        <p>A private Android app currently in closed testing on Google Play. It is not yet publicly available and coverage is limited to Korea, so no public link is provided at this stage.</p>
-                        <p>The interface was implemented as closely as possible from screens Minhu drew by hand while the project was being planned and shared in Notion.</p>
-                        <p>It ingests multiple public data APIs to maintain a stable data supply and includes home-screen widget support. A small group of family and friends are using it in testing form.</p>
-                        <div class="rounded-lg overflow-hidden border border-stone-200">
-                            <img src="https://res.cloudinary.com/dnswboo5z/image/upload/v1785007063/hudadak_widget_last_zjmgmb.png" alt="Hudadak home-screen widget showing live WAQI observed readings" class="w-full h-auto">
-                        </div>
-                        <p class="text-sm text-stone-500">Air quality and weather data provided by AirKorea (Korea Environment Corporation), the Korea Meteorological Administration (KMA), the <a href="https://waqi.info/" target="_blank" rel="noopener" class="underline hover:text-stone-700">World Air Quality Index project (WAQI)</a>, Open-Meteo, OpenAQ, and NASA FIRMS.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Shrimp Predictor -->
-            <div>
-                <div class="flex items-center gap-3 mb-4">
-                    <h3 class="text-xl font-semibold">Shrimp Predictor</h3>
-                    <span class="text-xs font-medium text-stone-500 border border-stone-300 rounded-full px-2.5 py-0.5">In development</span>
-                </div>
-                <div class="grid md:grid-cols-2 gap-6 items-start">
-                    <div class="rounded-xl overflow-hidden border border-stone-200 bg-white">
-                        <img src="https://res.cloudinary.com/dnswboo5z/image/upload/f_auto,q_auto,w_800/v1755055867/shrimp_predictor_pjmduy.png" alt="Shrimp Predictor" class="w-full h-auto object-cover">
-                    </div>
-                    <div class="space-y-4 text-stone-700 leading-relaxed">
-                        <p>A small toy service for exploring the color-genetics of ornamental freshwater shrimp. Matching is allowed only within the same species&mdash;Neocaridina (cherry-type) with Neocaridina, Bee shrimp with Bee shrimp, Amano with Amano&mdash;and the app flags cross-species pairings as non-viable.</p>
-                        <p>Sparked by unusual color variations appearing in a home aquarium. Still under active development and not yet open to the public.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Team -->
-        <section id="team" class="py-16 border-t border-stone-200">
-            <h2 class="text-2xl font-semibold tracking-tight mb-8">Team</h2>
-            <div class="md:flex gap-8 items-start">
-                <div class="md:w-1/3 mb-6 md:mb-0">
-                    <img src="https://res.cloudinary.com/dnswboo5z/image/upload/f_auto,q_auto,w_400/v1755055551/minhoo-profile_kzsumc.png" alt="Minhu" class="rounded-xl border border-stone-200 w-full">
-                </div>
-                <div class="md:w-2/3">
-                    <h3 class="text-xl font-semibold mb-4">Minhu</h3>
-                    <div class="space-y-4 text-stone-700 leading-relaxed">
-                        <p>Minhu did not speak until the age of three. From a very early age, however, he showed an unusual facility with machines and digital interfaces. He installed every available version of domestic navigation apps and could detect even minor UI changes between them.</p>
-                        <p>He developed a sustained interest in fine-dust data and checked air-quality numbers daily across multiple apps. When he drew, the images often came from scenes he had seen in navigation systems.</p>
-                        <p>Around age four he began speaking more. One of his early questions was &ldquo;Is there another Earth?&rdquo; That question led him to Universe Sandbox 2, a project he has continued to explore in depth ever since.</p>
-                        <p>Throughout this period he repeatedly expressed the wish to build services and programs the way his mother did.</p>
-                        <p>His mother, who had worked as a B2C service planner with a background in data, recognized patterns in how he engaged with systems and information. At the time she did not fully understand why her approach aligned so closely with his. Later, while seeking support for Minhu, both received the same AuDHD diagnosis.</p>
-                        <p>That shared lived experience clarified that a product-oriented, interest-driven way of working might be more useful for him than conventional educational paths.</p>
-                        <p>2e Studio was formed around this recognition. Mother and child work on real projects together&mdash;sometimes with more adult scaffolding, sometimes with less&mdash;gradually increasing completeness as Minhu grows.</p>
-                        <p>This is not a story of maternal devotion. It is a practical process of mutual understanding that happens when people who share a similar cognitive style build things side by side.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="py-16 border-t border-stone-200">
-            <h2 class="text-2xl font-semibold tracking-tight mb-6">Contact</h2>
-            <p class="text-stone-700 mb-3">For questions about 2e Studio or potential collaboration:</p>
-            <p class="text-stone-700"><strong class="font-semibold">Soul Spectrum Inc.</strong><br>
-            <a href="mailto:nanyoung@soulspectrum.kr" class="underline hover:text-stone-900">nanyoung@soulspectrum.kr</a></p>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="border-t border-stone-200">
-        <div class="max-w-3xl mx-auto px-6 py-10 text-sm text-stone-500 space-y-1.5">
-            <p class="font-medium text-stone-700">Soul Spectrum Inc.</p>
-            <p>This is an educational project, not a commercial business.</p>
-            <p class="pt-2">&copy; Soul Spectrum Inc.</p>
+        <div class="text-xs text-slate-400">
+            조사일: 2026-07-29
         </div>
-    </footer>
+    </div>
+    <!-- 탭 네비게이션 -->
+    <div class="max-w-screen-xl mx-auto px-4 flex gap-1 pb-0">
+        <button onclick="showTab('tab-summary')" id="btn-summary" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-blue-400 text-blue-300">요약 리포트</button>
+        <button onclick="showTab('tab-table')" id="btn-table" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-transparent text-slate-400 hover:text-slate-200">비교표</button>
+        <button onclick="showTab('tab-clauses')" id="btn-clauses" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-transparent text-slate-400 hover:text-slate-200">원문 조항</button>
+        <button onclick="showTab('tab-foia')" id="btn-foia" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-transparent text-slate-400 hover:text-slate-200">정보공개청구 대상</button>
+    </div>
+</header>
 
-    <script>
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-    </script>
+<main class="max-w-screen-xl mx-auto px-4 py-6">
+
+<!-- ===== 탭 1: 요약 리포트 ===== -->
+<div id="tab-summary">
+    <!-- 범례 -->
+    <div class="flex flex-wrap gap-2 mb-6 text-xs">
+        <span class="px-2 py-1 rounded status-confirmed font-medium">확인됨 (원문 근거 있음)</span>
+        <span class="px-2 py-1 rounded status-unconfirmed font-medium">미확인 (규정 미확보 또는 조항 없음)</span>
+        <span class="px-2 py-1 rounded status-unavailable font-medium">접근 불가 / 규정 미공개</span>
+        <span class="px-2 py-1 rounded status-partial font-medium">부분 확인 (공고문 기반)</span>
+    </div>
+
+    <!-- Q1 -->
+    <section class="mb-8">
+        <h2 class="text-lg font-bold mb-1 flex items-center gap-2">
+            <span class="bg-blue-700 text-white text-xs px-2 py-0.5 rounded">Q1</span>
+            보안서약·개인정보 보호 의무를 누구에게 부과하는가?
+        </h2>
+        <p class="text-sm text-slate-500 mb-3">전담변호사 개인 기준 vs. 소속 구성원 전원 vs. 법무법인 전체</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+            <div class="rounded-lg border border-green-300 bg-green-50 p-4">
+                <div class="text-xs font-semibold text-green-700 mb-2 uppercase tracking-wide">전담변호사 개인 기준 (확인)</div>
+                <div class="space-y-2">
+                    <div class="flex items-start gap-2">
+                        <span class="font-bold text-sm min-w-fit">신보</span>
+                        <span class="text-xs text-slate-600">"지원자격 및 결격사유는 각 전담변호사를 기준으로 판단함"</span>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="font-bold text-sm min-w-fit">기보</span>
+                        <span class="text-xs text-slate-600">"법무법인인 경우 전담변호사를 기준으로 결격사유 판단"</span>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="font-bold text-sm min-w-fit">KAMCO</span>
+                        <span class="text-xs text-slate-600">"법무법인인 경우 전담변호사를 기준으로 판단" (이미지 OCR)</span>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="font-bold text-sm min-w-fit">HF</span>
+                        <span class="text-xs text-slate-600">"법무법인 또는 법무조합은 전담변호사를 기준으로 판단"</span>
+                    </div>
+                </div>
+            </div>
+            <div class="rounded-lg border border-amber-300 bg-amber-50 p-4 col-span-1 md:col-span-1 lg:col-span-3">
+                <div class="text-xs font-semibold text-amber-700 mb-2 uppercase tracking-wide">미확인 (규정 미확보)</div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                    <div class="text-sm font-bold text-slate-700">건보공단 (NHIS)</div>
+                    <div class="text-sm font-bold text-slate-700">예보 (KDIC)</div>
+                    <div class="text-sm font-bold text-slate-700">근복공 (COMWEL)</div>
+                    <div class="text-sm font-bold text-slate-700">신보재단 (KOREG)</div>
+                </div>
+                <p class="text-xs text-slate-500 mt-2">규정 원문 미확보 상태. 정보공개청구 필요.</p>
+            </div>
+        </div>
+        <div class="mt-3 p-3 bg-blue-50 border border-blue-200 rounded text-sm text-blue-800">
+            <strong>결론:</strong> 확인된 4개 기관 모두 법무법인 전체가 아닌 <strong>전담변호사 개인</strong>을 기준으로 의무를 부과함. 법무법인 소속 다른 구성원에게 연대 의무를 부과하는 규정은 확인되지 않음.
+        </div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="mb-8">
+        <h2 class="text-lg font-bold mb-1 flex items-center gap-2">
+            <span class="bg-blue-700 text-white text-xs px-2 py-0.5 rounded">Q2</span>
+            위반·결격 시 제재가 누구에게 미치는가?
+        </h2>
+        <p class="text-sm text-slate-500 mb-3">전담변호사 개인 vs. 법무법인 전체</p>
+        <div class="overflow-x-auto rounded-lg border border-slate-200">
+            <table class="w-full text-sm">
+                <thead class="bg-slate-700 text-white">
+                    <tr>
+                        <th class="px-4 py-2 text-left font-medium">기관</th>
+                        <th class="px-4 py-2 text-left font-medium">제재 단위</th>
+                        <th class="px-4 py-2 text-left font-medium">원문 조항</th>
+                        <th class="px-4 py-2 text-left font-medium">제재 기간</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-t border-slate-100 bg-white">
+                        <td class="px-4 py-3 font-semibold">신보 (KODIT)</td>
+                        <td class="px-4 py-3"><span class="status-confirmed px-2 py-0.5 rounded text-xs font-medium">전담변호사 개인</span></td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">"계약 해지 후 2년 이내 재지원 불가"</td>
+                        <td class="px-4 py-3 font-bold text-blue-700">2년</td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-slate-50">
+                        <td class="px-4 py-3 font-semibold">기보 (KIBO)</td>
+                        <td class="px-4 py-3"><span class="status-confirmed px-2 py-0.5 rounded text-xs font-medium">전담변호사 개인</span></td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">"계약 해지 후 4년 이내 재지원 불가"</td>
+                        <td class="px-4 py-3 font-bold text-orange-600">4년</td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-white">
+                        <td class="px-4 py-3 font-semibold">KAMCO</td>
+                        <td class="px-4 py-3"><span class="status-confirmed px-2 py-0.5 rounded text-xs font-medium">전담변호사 개인</span></td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">"중도 해촉 후 5년 경과하지 않은 자 결격"</td>
+                        <td class="px-4 py-3 font-bold text-red-600">5년</td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-slate-50">
+                        <td class="px-4 py-3 font-semibold">HF (주택금융)</td>
+                        <td class="px-4 py-3"><span class="status-confirmed px-2 py-0.5 rounded text-xs font-medium">전담변호사 개인</span></td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">"징계 종료 후 3년 미경과자 결격"</td>
+                        <td class="px-4 py-3 font-bold text-slate-600">3년 (징계 기준)</td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-white">
+                        <td class="px-4 py-3 font-semibold text-slate-400">건보공단 (NHIS)</td>
+                        <td class="px-4 py-3"><span class="status-unconfirmed px-2 py-0.5 rounded text-xs font-medium">미확인</span></td>
+                        <td class="px-4 py-3 text-slate-400 text-xs">규정 미확보</td>
+                        <td class="px-4 py-3 text-slate-400">—</td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-slate-50">
+                        <td class="px-4 py-3 font-semibold text-slate-400">예보 (KDIC)</td>
+                        <td class="px-4 py-3"><span class="status-unconfirmed px-2 py-0.5 rounded text-xs font-medium">미확인</span></td>
+                        <td class="px-4 py-3 text-slate-400 text-xs">규정 미확보</td>
+                        <td class="px-4 py-3 text-slate-400">—</td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-white">
+                        <td class="px-4 py-3 font-semibold text-slate-400">근복공 (COMWEL)</td>
+                        <td class="px-4 py-3"><span class="status-unconfirmed px-2 py-0.5 rounded text-xs font-medium">미확인</span></td>
+                        <td class="px-4 py-3 text-slate-400 text-xs">규정 미확보</td>
+                        <td class="px-4 py-3 text-slate-400">—</td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-slate-50">
+                        <td class="px-4 py-3 font-semibold text-slate-400">신보재단 (KOREG)</td>
+                        <td class="px-4 py-3"><span class="status-unconfirmed px-2 py-0.5 rounded text-xs font-medium">미확인</span></td>
+                        <td class="px-4 py-3 text-slate-400 text-xs">규정 미확보</td>
+                        <td class="px-4 py-3 text-slate-400">—</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="mt-3 p-3 bg-blue-50 border border-blue-200 rounded text-sm text-blue-800">
+            <strong>결론:</strong> 확인된 4개 기관 모두 제재는 <strong>전담변호사 개인</strong>에게만 적용. 법무법인 단위 제재 규정 없음. 제재 기간은 신보(2년) &lt; 기보(4년) &lt; KAMCO(5년) 순으로 엄격해짐.
+        </div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="mb-8">
+        <h2 class="text-lg font-bold mb-1 flex items-center gap-2">
+            <span class="bg-blue-700 text-white text-xs px-2 py-0.5 rounded">Q3</span>
+            제재를 받은 자가 다른 명의로 재진입하는 것을 제한하는 규정이 있는가?
+        </h2>
+        <p class="text-sm text-slate-500 mb-3">타 법무법인 소속 우회 진입 차단 규정 존재 여부</p>
+        <div class="p-4 bg-red-50 border border-red-200 rounded-lg mb-4">
+            <div class="flex items-start gap-3">
+                <div class="text-red-500 text-xl mt-0.5">⚠</div>
+                <div>
+                    <p class="font-semibold text-red-800 text-sm">확인된 4개 기관 모두 해당 규정 없음</p>
+                    <p class="text-red-700 text-xs mt-1">각 기관의 재진입 제한은 <strong>전담변호사 개인의 동일 기관 재지원</strong>을 제한하는 것에 그침. 해당 전담변호사가 다른 법무법인 소속으로 명의를 변경하여 동일 기관에 재진입하는 것을 명시적으로 차단하는 규정은 발견되지 않음.</p>
+                </div>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="rounded-lg border border-slate-200 bg-white p-4">
+                <h3 class="text-sm font-semibold mb-2">기간 제한 방식 (3개 기관)</h3>
+                <div class="space-y-2 text-xs text-slate-600">
+                    <div class="flex justify-between items-center border-b pb-1">
+                        <span class="font-medium">신보 (KODIT)</span>
+                        <span class="font-bold text-blue-600">해지 후 2년</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b pb-1">
+                        <span class="font-medium">기보 (KIBO)</span>
+                        <span class="font-bold text-orange-600">해지 후 4년</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-medium">KAMCO</span>
+                        <span class="font-bold text-red-600">해촉 후 5년</span>
+                    </div>
+                </div>
+            </div>
+            <div class="rounded-lg border border-slate-200 bg-white p-4">
+                <h3 class="text-sm font-semibold mb-2">연임 횟수 제한 방식 (1개 기관)</h3>
+                <div class="text-xs text-slate-600">
+                    <div class="flex justify-between items-center">
+                        <span class="font-medium">HF (주택금융)</span>
+                        <span class="font-bold text-slate-600">3회 연임 후 연속 선임 불가</span>
+                    </div>
+                    <p class="text-slate-400 mt-2">※ 기간 제한이 아닌 연임 횟수 제한 방식으로 다른 기관과 상이. 공백 1회 후 재선임 가능 여부 불명확.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 신보 특이점 -->
+    <section class="mb-8">
+        <h2 class="text-lg font-bold mb-3">신보(KODIT) 규정의 위치</h2>
+        <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="text-center p-3 rounded bg-slate-50">
+                    <div class="text-2xl font-bold text-blue-600">동일</div>
+                    <div class="text-xs text-slate-500 mt-1">기본 구조 (전담변호사 개인 기준)</div>
+                    <div class="text-xs text-slate-400 mt-1">신보 = 기보 = KAMCO = HF</div>
+                </div>
+                <div class="text-center p-3 rounded bg-amber-50">
+                    <div class="text-2xl font-bold text-amber-600">최단</div>
+                    <div class="text-xs text-slate-500 mt-1">재진입 제한 기간</div>
+                    <div class="text-xs text-slate-400 mt-1">신보 2년 &lt; 기보 4년 &lt; KAMCO 5년</div>
+                </div>
+                <div class="text-center p-3 rounded bg-green-50">
+                    <div class="text-2xl font-bold text-green-600">신설 예정</div>
+                    <div class="text-xs text-slate-500 mt-1">보안서약서</div>
+                    <div class="text-xs text-slate-400 mt-1">2023.11 개정예고. 최신본 반영 여부 미확인.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- ===== 탭 2: 비교표 ===== -->
+<div id="tab-table" class="hidden">
+    <div class="mb-4 flex flex-wrap gap-2 text-xs">
+        <span class="status-confirmed px-2 py-1 rounded font-medium">확인됨</span>
+        <span class="status-unconfirmed px-2 py-1 rounded font-medium">미확인</span>
+        <span class="status-unavailable px-2 py-1 rounded font-medium">규정 미확보</span>
+    </div>
+    <div class="overflow-x-auto rounded-lg border border-slate-200 shadow-sm">
+        <table class="text-xs min-w-max">
+            <thead class="bg-slate-800 text-white">
+                <tr>
+                    <th class="px-3 py-2 text-left sticky left-0 bg-slate-800 z-20 min-w-[60px]">코드</th>
+                    <th class="px-3 py-2 text-left sticky left-[60px] bg-slate-800 z-20 min-w-[110px]">기관명</th>
+                    <th class="px-3 py-2 text-left min-w-[60px]">군</th>
+                    <th class="px-3 py-2 text-left min-w-[120px]">근거 문서</th>
+                    <th class="px-3 py-2 text-center min-w-[120px] bg-blue-900">Q1 의무 부과 대상</th>
+                    <th class="px-3 py-2 text-center min-w-[120px] bg-blue-900">Q2 제재 단위</th>
+                    <th class="px-3 py-2 text-center min-w-[120px] bg-blue-900">Q3 재진입 제한</th>
+                    <th class="px-3 py-2 text-center min-w-[90px]">재진입 기간</th>
+                    <th class="px-3 py-2 text-center min-w-[80px]">보안서약서</th>
+                    <th class="px-3 py-2 text-center min-w-[90px]">개인정보서약서</th>
+                    <th class="px-3 py-2 text-center min-w-[80px]">청렴서약서</th>
+                    <th class="px-3 py-2 text-center min-w-[70px]">계약기간</th>
+                    <th class="px-3 py-2 text-left min-w-[200px]">비고</th>
+                </tr>
+            </thead>
+            <tbody id="comparison-tbody">
+            </tbody>
+        </table>
+    </div>
+    <p class="text-xs text-slate-400 mt-3">* 원문 조항 전문은 [원문 조항] 탭 참조. comparison.csv 및 comparison.xlsx 파일로도 제공됨.</p>
+</div>
+
+<!-- ===== 탭 3: 원문 조항 ===== -->
+<div id="tab-clauses" class="hidden">
+    <div id="clauses-content" class="space-y-6">
+    </div>
+</div>
+
+<!-- ===== 탭 4: 정보공개청구 대상 ===== -->
+<div id="tab-foia" class="hidden">
+    <div class="mb-4 p-4 bg-amber-50 border border-amber-200 rounded-lg text-sm text-amber-800">
+        <strong>정보공개청구 필요 사유:</strong> 아래 기관들은 소송위임변호사 관련 규정 원문이 홈페이지에 공개되지 않아, 3개 핵심 질문에 대한 답변이 불가능한 상태입니다.
+    </div>
+    <div class="space-y-4">
+        <div class="rounded-lg border border-slate-200 bg-white overflow-hidden">
+            <table class="w-full text-sm">
+                <thead class="bg-slate-700 text-white">
+                    <tr>
+                        <th class="px-4 py-2 text-left">기관</th>
+                        <th class="px-4 py-2 text-left">청구 이유</th>
+                        <th class="px-4 py-2 text-left">청구 대상 문서</th>
+                        <th class="px-4 py-2 text-left">우선순위</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-t border-slate-100 bg-white">
+                        <td class="px-4 py-3 font-semibold">국민건강보험공단</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">내부규정자료실 소송 관련 규정 0건. 소송대리인 선임현황(분기별)만 공개 중.</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">「소송수행변호사 선임 및 운영에 관한 규정」 전문</td>
+                        <td class="px-4 py-3"><span class="bg-red-100 text-red-700 px-2 py-0.5 rounded text-xs font-medium">최우선</span></td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-slate-50">
+                        <td class="px-4 py-3 font-semibold">근로복지공단</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">법제처 행정규칙 DB 미등재 내부규정. 홈페이지 직접 접근 불가.</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">「소송사무처리규정」 전문 및 소송위임 변호사 관련 조항</td>
+                        <td class="px-4 py-3"><span class="bg-red-100 text-red-700 px-2 py-0.5 rounded text-xs font-medium">최우선</span></td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-white">
+                        <td class="px-4 py-3 font-semibold">예금보험공사</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">공모 공고 미확보. 홈페이지에서 소송위임변호사 공모 공고 페이지 미발견.</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">소송위임변호사 공모 공고문 및 선임 기준 규정 전문</td>
+                        <td class="px-4 py-3"><span class="bg-orange-100 text-orange-700 px-2 py-0.5 rounded text-xs font-medium">우선</span></td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-slate-50">
+                        <td class="px-4 py-3 font-semibold">지역신용보증재단중앙회</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">사규 공개 게시판 없음. 소송위임변호사 관련 규정 미공개.</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">소송위임변호사 선임 관련 사규 전문</td>
+                        <td class="px-4 py-3"><span class="bg-orange-100 text-orange-700 px-2 py-0.5 rounded text-xs font-medium">우선</span></td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-white">
+                        <td class="px-4 py-3 font-semibold">신용보증기금</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">2023년 11월 개정 예고 이후 최종 확정된 최신본 미확보. 보안서약서 신설 반영 여부 불명확.</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">「소송위임 변호사 선임 및 활용기준」 최신 개정본 전문</td>
+                        <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded text-xs font-medium">보통</span></td>
+                    </tr>
+                    <tr class="border-t border-slate-100 bg-slate-50">
+                        <td class="px-4 py-3 font-semibold">국민권익위원회</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">준수기준 원문 HWP 파일 텍스트 추출 실패. 보도자료만 확인 가능.</td>
+                        <td class="px-4 py-3 text-slate-600 text-xs">「소송수행 변호사 선정·운영의 투명성 제고를 위한 준수 기준」 원문</td>
+                        <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded text-xs font-medium">보통</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<footer class="border-t border-slate-200 mt-10">
+    <div class="max-w-screen-xl mx-auto px-4 py-6 text-xs text-slate-400">
+        <p>조사 방법: 각 기관 홈페이지 정보공개 게시판, 법률신문(lec.co.kr), 법제처 국가법령정보센터 직접 수집. 확인된 것만 기재; 추정 없음.</p>
+        <p class="mt-1">파일: <a href="comparison.csv" class="underline hover:text-slate-600">comparison.csv</a> · <a href="comparison.xlsx" class="underline hover:text-slate-600">comparison.xlsx</a> · <a href="clauses.md" class="underline hover:text-slate-600">clauses.md</a> · <a href="report.md" class="underline hover:text-slate-600">report.md</a></p>
+        <p class="mt-1">조사일: 2026-07-29 | 특정 법무법인·변호사 이름은 수집 대상이 아님. 제도 규정만 분석.</p>
+    </div>
+</footer>
+
+<script>
+// 탭 전환
+function showTab(tabId) {
+    ['tab-summary','tab-table','tab-clauses','tab-foia'].forEach(id => {
+        document.getElementById(id).classList.add('hidden');
+    });
+    document.getElementById(tabId).classList.remove('hidden');
+    
+    ['btn-summary','btn-table','btn-clauses','btn-foia'].forEach(id => {
+        const btn = document.getElementById(id);
+        btn.classList.remove('border-blue-400','text-blue-300');
+        btn.classList.add('border-transparent','text-slate-400');
+    });
+    const btnMap = {'tab-summary':'btn-summary','tab-table':'btn-table','tab-clauses':'btn-clauses','tab-foia':'btn-foia'};
+    const activeBtn = document.getElementById(btnMap[tabId]);
+    activeBtn.classList.add('border-blue-400','text-blue-300');
+    activeBtn.classList.remove('border-transparent','text-slate-400');
+}
+
+// 비교표 데이터
+const tableData = [
+    {
+        code: 'KODIT', name: '신용보증기금', group: '1군',
+        doc: '2024 공모공고', docUrl: 'http://www.lec.co.kr/news/articleView.html?idxno=748206',
+        q1: '전담변호사 개인', q1_status: 'confirmed',
+        q2: '전담변호사 개인', q2_status: 'confirmed',
+        q3: '유 (2년 제한)', q3_status: 'confirmed',
+        period: '2년',
+        security: '신설예정', security_status: 'partial',
+        privacy: '미확인', privacy_status: 'unconfirmed',
+        integrity: '확인', integrity_status: 'confirmed',
+        contract: '2년', delegate: '1명',
+        note: '2023.11 개정예고: 보안서약서 신설 예정. 최신본 반영 여부 미확인.'
+    },
+    {
+        code: 'KIBO', name: '기술보증기금', group: '1군',
+        doc: '2026 공모공고', docUrl: 'https://www.kibo.or.kr/lawyer/lawr/apply-notice-2026.do',
+        q1: '전담변호사 개인', q1_status: 'confirmed',
+        q2: '전담변호사 개인', q2_status: 'confirmed',
+        q3: '유 (4년 제한)', q3_status: 'confirmed',
+        period: '4년',
+        security: '미확인', security_status: 'unconfirmed',
+        privacy: '확인', privacy_status: 'confirmed',
+        integrity: '미확인', integrity_status: 'unconfirmed',
+        contract: '2년', delegate: '1명',
+        note: '신보와 구조 동일. 재진입 제한 기간 2배(4년).'
+    },
+    {
+        code: 'KAMCO', name: '한국자산관리공사', group: '1군',
+        doc: '2025 공모공고(이미지)', docUrl: 'https://www.kamco.or.kr/portal/bbs/view.do?mId=0105040000&bIdx=21505&ptIdx=263',
+        q1: '전담변호사 개인', q1_status: 'confirmed',
+        q2: '전담변호사 개인', q2_status: 'confirmed',
+        q3: '유 (5년 제한)', q3_status: 'confirmed',
+        period: '5년',
+        security: '미확인', security_status: 'unconfirmed',
+        privacy: '미확인', privacy_status: 'unconfirmed',
+        integrity: '확인', integrity_status: 'confirmed',
+        contract: '2년', delegate: '1명',
+        note: '이미지 공고문 기반. 재진입 제한 가장 엄격(5년).'
+    },
+    {
+        code: 'HF', name: '한국주택금융공사', group: '1군',
+        doc: '2025 공모공고(서울중부)', docUrl: 'https://hf.go.kr/ko/sub05/sub05_07_03.do?mode=view&articleNo=599441',
+        q1: '전담변호사 개인', q1_status: 'confirmed',
+        q2: '전담변호사 개인', q2_status: 'confirmed',
+        q3: '유 (3회 연임 제한)', q3_status: 'partial',
+        period: '3회 연임 후 불가',
+        security: '미확인', security_status: 'unconfirmed',
+        privacy: '확인', privacy_status: 'confirmed',
+        integrity: '미확인', integrity_status: 'unconfirmed',
+        contract: '2년', delegate: '1명',
+        note: '연임 횟수 제한 방식 (기간 제한 아님). 다른 기관과 상이.'
+    },
+    {
+        code: 'NHIS', name: '국민건강보험공단', group: '2군',
+        doc: '규정 미확보', docUrl: 'https://www.nhis.or.kr/nhis/together/wbhaec03300m01.do',
+        q1: '미확인', q1_status: 'unavailable',
+        q2: '미확인', q2_status: 'unavailable',
+        q3: '미확인', q3_status: 'unavailable',
+        period: '—',
+        security: '미확인', security_status: 'unavailable',
+        privacy: '미확인', privacy_status: 'unavailable',
+        integrity: '미확인', integrity_status: 'unavailable',
+        contract: '미확인', delegate: '미확인',
+        note: '내부규정자료실 소송 관련 규정 0건. 정보공개청구 필요.'
+    },
+    {
+        code: 'KDIC', name: '예금보험공사', group: '1군',
+        doc: '공모공고 미확보', docUrl: 'https://www.kdic.or.kr',
+        q1: '미확인', q1_status: 'unavailable',
+        q2: '미확인', q2_status: 'unavailable',
+        q3: '미확인', q3_status: 'unavailable',
+        period: '—',
+        security: '미확인', security_status: 'unavailable',
+        privacy: '미확인', privacy_status: 'unavailable',
+        integrity: '미확인', integrity_status: 'unavailable',
+        contract: '미확인', delegate: '미확인',
+        note: '공모 공고 미확보. 정보공개청구 필요.'
+    },
+    {
+        code: 'COMWEL', name: '근로복지공단', group: '2군',
+        doc: '소송사무처리규정(미확보)', docUrl: 'https://www.comwel.or.kr',
+        q1: '미확인', q1_status: 'unavailable',
+        q2: '미확인', q2_status: 'unavailable',
+        q3: '미확인', q3_status: 'unavailable',
+        period: '—',
+        security: '미확인', security_status: 'unavailable',
+        privacy: '미확인', privacy_status: 'unavailable',
+        integrity: '미확인', integrity_status: 'unavailable',
+        contract: '미확인', delegate: '미확인',
+        note: '법제처 DB 미등재 내부규정. 정보공개청구 필요.'
+    },
+    {
+        code: 'KOREG', name: '신용보증재단중앙회', group: '1군',
+        doc: '규정 미확보', docUrl: 'https://www.koreg.or.kr',
+        q1: '미확인', q1_status: 'unavailable',
+        q2: '미확인', q2_status: 'unavailable',
+        q3: '미확인', q3_status: 'unavailable',
+        period: '—',
+        security: '미확인', security_status: 'unavailable',
+        privacy: '미확인', privacy_status: 'unavailable',
+        integrity: '미확인', integrity_status: 'unavailable',
+        contract: '미확인', delegate: '미확인',
+        note: '사규 공개 게시판 없음. 정보공개청구 필요.'
+    }
+];
+
+function statusClass(status) {
+    if (status === 'confirmed') return 'status-confirmed';
+    if (status === 'unconfirmed') return 'status-unconfirmed';
+    if (status === 'unavailable') return 'status-unavailable';
+    return 'status-partial';
+}
+
+// 비교표 렌더링
+function renderTable() {
+    const tbody = document.getElementById('comparison-tbody');
+    tbody.innerHTML = tableData.map((d, i) => `
+        <tr class="${i%2===0?'bg-white':'bg-slate-50'} border-t border-slate-100 hover:bg-blue-50 transition-colors">
+            <td class="px-3 py-2 font-mono font-bold text-slate-500 sticky left-0 ${i%2===0?'bg-white':'bg-slate-50'} z-10">${d.code}</td>
+            <td class="px-3 py-2 font-semibold sticky left-[60px] ${i%2===0?'bg-white':'bg-slate-50'} z-10 whitespace-nowrap">${d.name}</td>
+            <td class="px-3 py-2 text-slate-500">${d.group}</td>
+            <td class="px-3 py-2"><a href="${d.docUrl}" target="_blank" class="text-blue-600 underline hover:text-blue-800">${d.doc}</a></td>
+            <td class="px-3 py-2 text-center"><span class="${statusClass(d.q1_status)} px-2 py-0.5 rounded text-xs font-medium whitespace-nowrap">${d.q1}</span></td>
+            <td class="px-3 py-2 text-center"><span class="${statusClass(d.q2_status)} px-2 py-0.5 rounded text-xs font-medium whitespace-nowrap">${d.q2}</span></td>
+            <td class="px-3 py-2 text-center"><span class="${statusClass(d.q3_status)} px-2 py-0.5 rounded text-xs font-medium whitespace-nowrap">${d.q3}</span></td>
+            <td class="px-3 py-2 text-center font-bold ${d.period==='—'?'text-slate-300':d.period.includes('5')? 'text-red-600':d.period.includes('4')?'text-orange-600':d.period.includes('2')?'text-blue-600':'text-slate-600'}">${d.period}</td>
+            <td class="px-3 py-2 text-center"><span class="${statusClass(d.security_status)} px-2 py-0.5 rounded text-xs">${d.security}</span></td>
+            <td class="px-3 py-2 text-center"><span class="${statusClass(d.privacy_status)} px-2 py-0.5 rounded text-xs">${d.privacy}</span></td>
+            <td class="px-3 py-2 text-center"><span class="${statusClass(d.integrity_status)} px-2 py-0.5 rounded text-xs">${d.integrity}</span></td>
+            <td class="px-3 py-2 text-center">${d.contract}</td>
+            <td class="px-3 py-2 text-slate-500 text-xs max-w-xs">${d.note}</td>
+        </tr>
+    `).join('');
+}
+
+// 원문 조항 탭 렌더링
+const clausesData = [
+    {
+        code: 'KODIT', name: '신용보증기금', status: 'partial',
+        source: '2024년도 소송위임변호사 공개모집 공고 (법률신문 lec.co.kr, 2024.10.14.)',
+        url: 'http://www.lec.co.kr/news/articleView.html?idxno=748206',
+        clauses: [
+            { label: 'Q1 의무 부과 대상', quote: '"지원자격 및 결격사유는 각 전담변호사를 기준으로 판단함 ※ 대표가 수인인 개인변호사 사무소는 대표 중 1인만 지원 가능"', interpretation: '법무법인 소속이더라도 결격사유 판단은 전담변호사 개인 기준. 법무법인 전체에 대한 결격 규정 없음.' },
+            { label: 'Q2·Q3 제재 및 재진입 제한', quote: '"④ 계약 해지 후 2년 이내 재지원 불가"', interpretation: '전담변호사 개인 기준 2년 제한. 다른 법무법인 소속으로 재진입하는 경우의 제한 규정 명시 없음.' },
+            { label: '보안서약서 (개정 예고)', quote: '"개인정보 유출 방지를 위한 보안서약서 징구 신설" (2023.11 개정예고 PDF, evidence/kodit/kodit_2023_amendment_notice.pdf)', interpretation: '2023년 11월 개정 예고 단계. 최신 공고문(2024년)에 반영 여부 미확인.' }
+        ]
+    },
+    {
+        code: 'KIBO', name: '기술보증기금', status: 'partial',
+        source: '2026년도 소송수행변호사 공모 공고 (기보 공식 홈페이지)',
+        url: 'https://www.kibo.or.kr/lawyer/lawr/apply-notice-2026.do',
+        clauses: [
+            { label: 'Q1 의무 부과 대상', quote: '"법무법인인 경우 전담변호사를 기준으로 결격사유 판단"', interpretation: '법무법인 소속이더라도 결격사유 판단은 전담변호사 개인 기준.' },
+            { label: 'Q2·Q3 제재 및 재진입 제한', quote: '"계약 해지 후 4년 이내 재지원 불가"', interpretation: '전담변호사 개인 기준 4년 제한. 신보(2년)보다 엄격. 다른 법무법인 소속 재진입 제한 명시 없음.' },
+            { label: '개인정보 동의서', quote: '"개인정보수집·이용동의서" (제출서류 목록 포함)', interpretation: '확인됨.' }
+        ]
+    },
+    {
+        code: 'KAMCO', name: '한국자산관리공사', status: 'partial',
+        source: '2025년 고문변호사 공모 공고 이미지 (KAMCO 홈페이지, OCR 확인)',
+        url: 'https://www.kamco.or.kr/portal/bbs/view.do?mId=0105040000&bIdx=21505&ptIdx=263',
+        clauses: [
+            { label: 'Q1 의무 부과 대상', quote: '"법무법인인 경우 전담변호사를 기준으로 판단" (이미지 OCR)', interpretation: '법무법인 소속이더라도 결격사유 판단은 전담변호사 개인 기준.' },
+            { label: 'Q2·Q3 제재 및 재진입 제한', quote: '"중도 해촉 후 5년 경과하지 않은 자 결격" (이미지 OCR)', interpretation: '전담변호사 개인 기준 5년 제한. 신보(2년)·기보(4년)보다 엄격. 다른 법무법인 소속 재진입 제한 명시 미확인.' },
+            { label: '청렴서약서', quote: '"청렴서약서" (제출서류 목록 포함, 이미지 확인)', interpretation: '확인됨.' }
+        ]
+    },
+    {
+        code: 'HF', name: '한국주택금융공사', status: 'partial',
+        source: '2025년 소송위임변호사 공모 공고 서울중부지사 (HF 홈페이지)',
+        url: 'https://hf.go.kr/ko/sub05/sub05_07_03.do?mode=view&articleNo=599441',
+        clauses: [
+            { label: 'Q1 의무 부과 대상', quote: '"법무법인 또는 법무조합은 전담변호사를 기준으로 판단"', interpretation: '법무법인 소속이더라도 결격사유 판단은 전담변호사 개인 기준.' },
+            { label: 'Q2 제재 단위', quote: '"징계 종료 후 3년 미경과자 결격" (개인 기준)', interpretation: '징계 기준 결격사유는 전담변호사 개인에게 적용.' },
+            { label: 'Q3 재진입 제한 — 다른 기관과 상이한 방식', quote: '"3회 연임 후 연속 선임 불가"', interpretation: '기간 제한이 아닌 연임 횟수 제한 방식. 3회 연임 후 공백 1회 후 재선임 가능 여부 불명확. 다른 법무법인 소속 재진입 제한 명시 없음.' },
+            { label: '개인정보 동의서', quote: '"개인정보 수집·이용 동의서" (별첨)', interpretation: '확인됨.' }
+        ]
+    },
+    {
+        code: 'NHIS', name: '국민건강보험공단', status: 'unavailable',
+        source: '규정 미확보',
+        url: 'https://www.nhis.or.kr/nhis/together/wbhaec03300m01.do',
+        clauses: [
+            { label: '전체', quote: '해당 없음', interpretation: '내부규정자료실 소송 관련 규정 0건. "규정 전문을 확보했으나 해당 조항 없음"이 아닌 "규정 미확보로 확인 불가" 상태.' }
+        ]
+    },
+    {
+        code: 'KDIC', name: '예금보험공사', status: 'unavailable',
+        source: '공모 공고 미확보',
+        url: 'https://www.kdic.or.kr',
+        clauses: [
+            { label: '전체', quote: '해당 없음', interpretation: '공모 공고 미확보. 정보공개청구 필요.' }
+        ]
+    },
+    {
+        code: 'COMWEL', name: '근로복지공단', status: 'unavailable',
+        source: '소송사무처리규정 미확보',
+        url: 'https://www.comwel.or.kr',
+        clauses: [
+            { label: '전체', quote: '해당 없음', interpretation: '법제처 행정규칙 DB 미등재 내부규정. 홈페이지 직접 접근 불가. 정보공개청구 필요.' }
+        ]
+    },
+    {
+        code: 'KOREG', name: '지역신용보증재단중앙회', status: 'unavailable',
+        source: '규정 미확보',
+        url: 'https://www.koreg.or.kr',
+        clauses: [
+            { label: '전체', quote: '해당 없음', interpretation: '사규 공개 게시판 없음. 정보공개청구 필요.' }
+        ]
+    }
+];
+
+function renderClauses() {
+    const container = document.getElementById('clauses-content');
+    container.innerHTML = clausesData.map(d => `
+        <div class="rounded-lg border ${d.status==='unavailable'?'border-red-200 bg-red-50':d.status==='partial'?'border-blue-200 bg-blue-50':'border-green-200 bg-green-50'} overflow-hidden">
+            <div class="px-4 py-3 ${d.status==='unavailable'?'bg-red-100':'bg-blue-100'} flex items-center justify-between">
+                <div>
+                    <span class="font-bold text-sm">${d.code} — ${d.name}</span>
+                    <span class="ml-2 text-xs text-slate-500">${d.source}</span>
+                </div>
+                <a href="${d.url}" target="_blank" class="text-xs text-blue-600 underline hover:text-blue-800">원문 URL</a>
+            </div>
+            <div class="p-4 space-y-3">
+                ${d.clauses.map(c => `
+                    <div class="border-l-4 ${d.status==='unavailable'?'border-red-300':'border-blue-400'} pl-3">
+                        <div class="text-xs font-semibold text-slate-500 mb-1">${c.label}</div>
+                        <blockquote class="text-sm text-slate-700 bg-white rounded px-3 py-2 border border-slate-200 font-mono">${c.quote}</blockquote>
+                        <p class="text-xs text-slate-500 mt-1">→ ${c.interpretation}</p>
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+    `).join('');
+}
+
+// 초기화
+renderTable();
+renderClauses();
+</script>
 </body>
 </html>
