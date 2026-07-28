@@ -1,0 +1,38 @@
+{
+  "institution": "신용보증기금",
+  "code": "KODIT",
+  "collector": "Claude Code (원격 실행 환경)",
+  "fetched_at_kst": "2026-07-28 (KST 2026-07-29 01:27)",
+  "network_policy": "GitHub 전용 egress. 비-GitHub 호스트 CONNECT 403 정책거부.",
+  "attempts": [
+    {
+      "source_url": "https://www.kodit.co.kr/kodit/na/ntt/selectNttList.do?mi=2811&bbsId=46&aditCol1=270",
+      "label": "사규공개 게시판",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    },
+    {
+      "source_url": "https://www.kodit.co.kr/kodit/na/ntt/selectNttList.do?mi=2812&bbsId=322",
+      "label": "사규 제·개정 예고",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    },
+    {
+      "source_url": "https://www.kodit.co.kr/kodit/cm/cntnts/cntntsView.do?mi=2806&cntntsId=11378",
+      "label": "사전정보공표 시스템",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    }
+  ],
+  "note": "지시문상 기준점(신보). 사규공개 게시판 존재 확인(검색). 원문 미열람.",
+  "sha256": null
+}

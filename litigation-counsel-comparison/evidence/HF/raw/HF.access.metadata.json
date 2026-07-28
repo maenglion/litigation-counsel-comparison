@@ -1,0 +1,38 @@
+{
+  "institution": "한국주택금융공사",
+  "code": "HF",
+  "collector": "Claude Code (원격 실행 환경)",
+  "fetched_at_kst": "2026-07-28 (KST 2026-07-29 01:27)",
+  "network_policy": "GitHub 전용 egress. 비-GitHub 호스트 CONNECT 403 정책거부.",
+  "attempts": [
+    {
+      "source_url": "https://www.hf.go.kr/ko/sub05/sub05_08_04.do",
+      "label": "자문변호사 현황",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    },
+    {
+      "source_url": "https://hf.go.kr/ko/sub05/sub05_08_03.do?mode=view&articleNo=13696",
+      "label": "법무정보(법무사 사건위임 및 보수지급기준 사전예고)",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    },
+    {
+      "source_url": "https://www.hf.go.kr/ko/sub06/sub06_02_01.do",
+      "label": "정보공개청구",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    }
+  ],
+  "note": "법무정보/자문변호사현황 페이지 확인(검색). 변호사 소송위임 규정 원문 미열람. '법무사' 규정은 대상 상이.",
+  "sha256": null
+}

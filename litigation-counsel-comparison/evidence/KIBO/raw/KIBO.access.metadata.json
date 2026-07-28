@@ -1,0 +1,29 @@
+{
+  "institution": "기술보증기금",
+  "code": "KIBO",
+  "collector": "Claude Code (원격 실행 환경)",
+  "fetched_at_kst": "2026-07-28 (KST 2026-07-29 01:27)",
+  "network_policy": "GitHub 전용 egress. 비-GitHub 호스트 CONNECT 403 정책거부.",
+  "attempts": [
+    {
+      "source_url": "https://www.kibo.or.kr/dbranch/fomt/fomt01/fomt0107.do",
+      "label": "정보공개>서식 자료실",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    },
+    {
+      "source_url": "https://www.kibo.or.kr/COMN0301/listView.do",
+      "label": "기술보증기금 규정/공지 목록",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    }
+  ],
+  "note": "신보와 가장 유사 구조로 지목된 기관. 사규 목록 페이지 미확인, 원문 미열람.",
+  "sha256": null
+}

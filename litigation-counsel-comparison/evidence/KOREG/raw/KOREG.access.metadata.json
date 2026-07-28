@@ -1,0 +1,29 @@
+{
+  "institution": "지역신용보증재단중앙회",
+  "code": "KOREG",
+  "collector": "Claude Code (원격 실행 환경)",
+  "fetched_at_kst": "2026-07-28 (KST 2026-07-29 01:27)",
+  "network_policy": "GitHub 전용 egress. 비-GitHub 호스트 CONNECT 403 정책거부.",
+  "attempts": [
+    {
+      "source_url": "https://www.koreg.or.kr/",
+      "label": "공식 사이트(추정, 미검증)",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    },
+    {
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=112392",
+      "label": "지역신용보증재단법(참고 법령)",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    }
+  ],
+  "note": "중앙회 고유 소송위임/변호사 선임 사규 검색 미노출. 개별 지역재단과 규정 상이 가능. 정보공개청구 후보.",
+  "sha256": null
+}

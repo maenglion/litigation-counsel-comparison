@@ -1,0 +1,20 @@
+{
+  "institution": "예금보험공사",
+  "code": "KDIC",
+  "collector": "Claude Code (원격 실행 환경)",
+  "fetched_at_kst": "2026-07-28 (KST 2026-07-29 01:27)",
+  "network_policy": "GitHub 전용 egress. 비-GitHub 호스트 CONNECT 403 정책거부.",
+  "attempts": [
+    {
+      "source_url": "https://www.kdic.or.kr/",
+      "label": "공식 사이트(추정, 미검증)",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    }
+  ],
+  "note": "검색에서 KDIC 고유 소송위임/변호사 선임 규정 미노출. 정보공개청구 후보.",
+  "sha256": null
+}

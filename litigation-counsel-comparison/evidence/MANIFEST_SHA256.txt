@@ -1,0 +1,35 @@
+# MANIFEST_SHA256.txt
+# 원문(raw) 파일 SHA-256 목록.
+# 생성: 2026-07-28 (KST 2026-07-29 01:27)
+# 상태: 확보된 원문 0건 — egress 정책으로 전 대상 사이트 접근불가(CONNECT 403).
+# 원문을 확보하면 각 파일의 SHA-256을 아래에 기록할 것.
+#
+# <sha256>  <상대경로>
+
+7d3c6300c7b667dae553975da2eebaf13ef1f0d12195c0416494e8230ac2e976  KODIT/raw/KODIT.access.metadata.json
+3ef5787ffa82721397a557285f75c90a05fad72c49eab777d425d4d0d17fe1c4  KODIT/clauses.md
+4b934bb7ccdb3ee5736a8c78c14887a43ec7539e5b982fbf57f1c320987570ba  KODIT/extracted/KODIT.README.txt
+8e4a259a6790718d92ad188c2786ca1e794a59d4a4d075e0fc5f1f0b49a1ac11  KIBO/raw/KIBO.access.metadata.json
+72e29014969dc19a480735737fc4b99eb49bef79c60810ed76e8454bbe2b743a  KIBO/clauses.md
+8f09116a6540eeea0d0fad966358571d53ed6a898298d0cc1ec4c9882ccd80c4  KIBO/extracted/KIBO.README.txt
+514cdceeaefffac59f11837fc2ff2a4a18f01cd399b098a9d0c2fc8b5730f0bb  NHIS/raw/NHIS.access.metadata.json
+beae6b5c44b6e0ee386f3d1a495a7b6ae1fed78f50d2ca8e08b2fdb8889ccba1  NHIS/clauses.md
+b0e08c1438eafe29cc15c8d9f0031ec71c476d67c728e7d7fa0840b987835332  NHIS/extracted/NHIS.README.txt
+fef0746d6bfaa8597efadfe3bf5ac0dc212e8d1153bd8fd99b2111da0e8e9e27  KAMCO/raw/KAMCO.access.metadata.json
+888aad7870fea765a6c32b9c29a5c1d20b3d2bdb23872e0c4863e1c8b99a981b  KAMCO/clauses.md
+d5c81130f6b3ea24ff3a01d8be9ccfa1964ec676d87fc92aba5b3b360b62ca71  KAMCO/extracted/KAMCO.README.txt
+07b2b66a798980b52669eab1688d70ef5d92a6cf94db377f189dc6bfbd679ef5  KDIC/raw/KDIC.access.metadata.json
+f3f79e66390f31143c98f7a9869c22ec9a9de2fa3f57b91810e98d1c985b4564  KDIC/clauses.md
+a0e6fbe7dba317b5fb678211d1af5458f2597b9bda18f03613d3d8216556ccdf  KDIC/extracted/KDIC.README.txt
+7715968fd28b8ba01148a439a1a4efce413b6f29260ee1471fb3845f6dab2b9e  HF/raw/HF.access.metadata.json
+52948a5489702263b66070c4d520e31035549b4cd4bb7f32f5b2c0705e31a24a  HF/clauses.md
+572f540da44a5ee098fbc7cd4fc0c4c97bb0415a8ab214621c3b4b44ef93ac09  HF/extracted/HF.README.txt
+e39baf4a04dfb99fd67cea25476c1819c9a00c6301b573165d63546bdf66aa24  KOREG/raw/KOREG.access.metadata.json
+c3c953f84d7b8c74ff7614810530ccb0fb259214f99df240e3c917058436875c  KOREG/clauses.md
+4067c71dcacfd711a92e60cf52ec0ab84c95ab8a98a0733c6f64b87dbe856a28  KOREG/extracted/KOREG.README.txt
+f7ba466c33b4cfd80bec2c6b5f78a54218cb5ff644b86522babf3cab3c493b85  COMWEL/raw/COMWEL.access.metadata.json
+18ac2516fe14680e3b3039e29c6a83403390388db532ec9eb018e64050ee8172  COMWEL/clauses.md
+b6339d3dfbd1ad6cfb289ba33b5bff37f0c8acf180b529f39c4a587a92baf5e3  COMWEL/extracted/COMWEL.README.txt
+9859dd29a402a734e15ec27a837576c4f224121f89628ab6468009d653f5d1b1  ACRC/raw/ACRC.access.metadata.json
+c5e3ad044eb6317aab9aa3792d42987e6799b045bc6032b887978f7fd23812a0  ACRC/clauses.md
+e310a3cd4b9444c35db9c8c2f22dd741a49d8bf2396aaddf00f9139933e288a5  ACRC/extracted/ACRC.README.txt

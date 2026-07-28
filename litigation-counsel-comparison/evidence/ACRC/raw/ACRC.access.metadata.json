@@ -1,0 +1,20 @@
+{
+  "institution": "국민권익위원회(참고)",
+  "code": "ACRC",
+  "collector": "Claude Code (원격 실행 환경)",
+  "fetched_at_kst": "2026-07-28 (KST 2026-07-29 01:27)",
+  "network_policy": "GitHub 전용 egress. 비-GitHub 호스트 CONNECT 403 정책거부.",
+  "attempts": [
+    {
+      "source_url": "https://www.acrc.go.kr/board.es?mid=a10402010000&bid=4A&act=view&list_no=6557&nPage=448",
+      "label": "보도자료 '공공기관 소송수행 변호사 선정 투명해진다'",
+      "method": "WebFetch / curl (HTTPS via egress proxy)",
+      "http_status": "403 (proxy CONNECT rejected — policy denial)",
+      "content_type": null,
+      "content_length": null,
+      "result": "접근불가 — 원문 미수집"
+    }
+  ],
+  "note": "제도 원천 권고기준. 보도자료 존재 확인(검색). 기준 원문 PDF/본문 미열람.",
+  "sha256": null
+}
