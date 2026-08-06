@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "보존 증거 항목",
+  "type": "object",
+  "required": ["evidenceId","sourceMarkdownName","publicName","fileSize","sha256","verifiedAtKst","verifiedAtUtc","releaseRound"],
+  "properties": {
+    "evidenceId": {"type":"string","pattern":"^E-[0-9]{3}$"},
+    "sourceMarkdownName": {"type":"string"},
+    "originalName": {"type":"string"},
+    "publicName": {"type":"string","pattern":"^E-[0-9]{3}\\.md$"},
+    "fileSize": {"type":"integer","minimum":0},
+    "sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+    "relatedPublicationIds": {"type":"array","items":{"type":"string","pattern":"^P-[0-9]{3}$"}}
+  }
+}

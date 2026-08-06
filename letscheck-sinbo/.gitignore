@@ -1,0 +1,5 @@
+project_sources/*.md
+reports/personal_data_scan.json
+*.log
+__pycache__/
+*.pyc
